@@ -173,4 +173,9 @@ Current Version:2.0
 
 Suggestions, feature requests, and constructive feedback are always welcome. If you have ideas that could improve this project or expand its capabilities, feel free to open an issue or submit a pull request.
 
-As this project continues to evolve, new features and improvements will be added based on practical use cases and industry requirements.
+As this project continues to evolve, new features and improvements will be added based on practical use cases and industry requirements.   
+ 🌐 Live Demo
+
+Try the application here:
+
+https://data-analyst-job-market-analyzer-aggnvr9kh4jj5umtljdbe3.streamlit.app/
