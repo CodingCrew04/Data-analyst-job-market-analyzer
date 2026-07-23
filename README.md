@@ -69,7 +69,7 @@ extract_skills.py  -->  jobs_tagged.csv
    - `my_skill_gap.png` — your skills vs. market demand
    - `findings.md` — a written summary of key insights
 
-## Key Findings
+ Key Findings
 *(Replace this section with YOUR actual findings once you run it on real
 data — this is what recruiters and interviewers will read first.)*
 
@@ -81,14 +81,14 @@ data — this is what recruiters and interviewers will read first.)*
   postings but wasn't part of my current skill set — so I'm prioritizing
   it next."
 
-## What I'd improve with more time
+What I'd improve with more time
 - Expand the skill dictionary with synonyms and more tools
 - Use a proper NLP library (spaCy) instead of regex for more nuanced
   extraction (e.g., distinguishing "R" the language from stray letters)
 - Pull data across multiple countries/regions to compare markets
 - Automate this to re-run weekly and track how demand shifts over time
 
-## Files in this project
+ Files in this project
 | File | Purpose |
 |---|---|
 | `fetch_jobs_api.py` | Pulls real job data from Adzuna API |
@@ -97,3 +97,80 @@ data — this is what recruiters and interviewers will read first.)*
 | `extract_skills.py` | Tags postings with skill keywords |
 | `analyze.py` | Generates charts and findings |
 | `requirements.txt` | Python dependencies |
+---
+
+💡 Project Vision
+
+The current version of this project focuses on analyzing real-world Data Analyst job postings to identify the most in-demand skills and compare them against a user's existing skill set.
+
+The long-term vision is to evolve this project into an AI-powered Career Intelligence Platform that helps aspiring data professionals understand market expectations, identify skill gaps, optimize resumes, and make informed career decisions through data-driven insights and artificial intelligence.
+
+The objective is not only to analyze job market trends but also to provide personalized guidance that supports continuous learning and career growth.
+
+---
+
+ 🚀 Future Roadmap
+
+This project is under active development, with several planned enhancements aimed at making it a more comprehensive career analytics platform.
+
+ Version 3.0 – Advanced Interactive Dashboard
+
+- Replace static Matplotlib charts with interactive Plotly visualizations.
+- Add advanced dashboard filters for skills and experience levels.
+- Introduce heatmaps, treemaps, and additional analytical visualizations.
+- Improve dashboard responsiveness and overall user experience.
+- Enable users to download filtered insights and reports.
+
+---
+
+Version 4.0 – Resume Intelligence
+
+- Support resume upload in PDF and DOCX formats.
+- Extract technical skills using Natural Language Processing (NLP).
+- Compare resume skills against current job market requirements.
+- Generate an ATS compatibility score.
+- Highlight missing keywords and provide resume improvement suggestions.
+
+---
+
+ Version 5.0 – AI Career Assistant
+
+- Generate personalized learning roadmaps based on identified skill gaps.
+- Provide AI-powered career recommendations.
+- Recommend certifications, courses, and learning resources.
+- Introduce a Career Readiness Score based on market demand.
+- Track learning progress through an interactive dashboard.
+- Generate downloadable personalized career reports.
+
+---
+
+📌 Project Status
+
+Current Version:2.0
+
+✅ Completed
+
+- Real-world job market data collection using the Adzuna API
+- Skill extraction from job descriptions
+- Skill frequency analysis
+- Experience-level skill comparison
+- Personal skill gap analysis
+- Interactive Streamlit dashboard
+- Market Match Score
+- Learning Roadmap
+
+🚧 Planned
+
+- Interactive Plotly Dashboard
+- Resume Intelligence Module
+- AI Career Assistant
+- ATS Resume Analysis
+- Career Readiness Score
+- PDF Report Generation
+
+---
+ 🤝 Contributions & Feedback
+
+Suggestions, feature requests, and constructive feedback are always welcome. If you have ideas that could improve this project or expand its capabilities, feel free to open an issue or submit a pull request.
+
+As this project continues to evolve, new features and improvements will be added based on practical use cases and industry requirements.
