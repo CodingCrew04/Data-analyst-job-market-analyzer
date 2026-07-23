@@ -1,4 +1,7 @@
 requests
-pandas
-matplotlib
-python-dotenv
+   pandas
+   matplotlib
+   python-dotenv
+   streamlit
+   plotly
+   pdfplumber
